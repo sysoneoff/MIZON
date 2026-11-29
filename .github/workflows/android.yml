@@ -45,6 +45,9 @@ jobs:
           cache: true
       - run: flutter config --no-analytics
       - run: flutter pub get --enforce-lockfile
+      - name: Resolve finance_core test dependencies
+        working-directory: packages/finance_core
+        run: dart pub get --enforce-lockfile
       - name: Verify generated schema
         run: |
           cp lib/core/database/schema.dart /tmp/schema.before.dart
@@ -56,7 +59,6 @@ jobs:
       - name: Domain accuracy tests
         working-directory: packages/finance_core
         run: |
-          dart pub get --enforce-lockfile
           dart test --reporter expanded | tee ../../evidence/core-tests-final.txt
       - name: Build verified host SQLCipher
         run: bash tool/ci_sqlcipher.sh
