@@ -108,7 +108,7 @@ class NotificationService {
           await plugin.zonedSchedule(
             number(row, 'notification_id'),
             'MIZON',
-            row['title'] as String,
+            body,
             tz.TZDateTime.from(due, tz.local),
             _details,
             androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,

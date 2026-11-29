@@ -211,19 +211,21 @@ void main() {
       image.dispose();
     });
   });
-  testWidgets('quick add keypad saves a real ledger transaction', (
+  testWidgets('quick add native keyboard saves a real ledger transaction', (
     tester,
   ) async {
     await mount(tester);
     await tester.tap(find.byTooltip('Quick add'));
     await settle(tester);
-    final key = find.widgetWithText(TextButton, '7');
-    await tester.scrollUntilVisible(
-      key,
-      300,
-      scrollable: find.byType(Scrollable).last,
+    final field = find.byKey(const ValueKey('transactionAmount'));
+    await tester.ensureVisible(field);
+    expect(
+      tester.widget<TextField>(field).keyboardType,
+      const TextInputType.numberWithOptions(decimal: true),
     );
-    await tester.tap(key);
+    expect(find.widgetWithText(TextButton, '7'), findsNothing);
+    await tester.enterText(field, '7');
+    await tester.testTextInput.receiveAction(TextInputAction.done);
     await tester.pump();
     final save = find.widgetWithText(FilledButton, 'Save');
     await tester.scrollUntilVisible(

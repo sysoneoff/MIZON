@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'package:finance_core/finance_core.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../app/providers.dart';
@@ -474,7 +475,19 @@ class _TransactionFormPageState extends ConsumerState<TransactionFormPage> {
   final title = TextEditingController(),
       note = TextEditingController(),
       tags = TextEditingController();
-  String amount = '0', kind = 'expense';
+  final amountController = TextEditingController();
+  String kind = 'expense';
+  String get amount => amountController.text.replaceAll(',', '.');
+  set amount(String value) => amountController.text = value == '0' ? '' : value;
+  bool get validAmount {
+    try {
+      return Money.parse(amount, currency).minor > 0;
+    } on FormatException {
+      return false;
+    } on RangeError {
+      return false;
+    }
+  }
   String? walletId, categoryId, targetId, memberId;
   int fee = 0;
   int? received;
@@ -564,6 +577,7 @@ class _TransactionFormPageState extends ConsumerState<TransactionFormPage> {
     title.dispose();
     note.dispose();
     tags.dispose();
+    amountController.dispose();
     super.dispose();
   }
 
@@ -587,32 +601,12 @@ class _TransactionFormPageState extends ConsumerState<TransactionFormPage> {
     );
   }
 
-  void key(String key) {
-    setState(() {
-      if (key == 'back') {
-        amount = amount.length > 1
-            ? amount.substring(0, amount.length - 1)
-            : '0';
-        return;
-      }
-      if (key == '.') {
-        if (!amount.contains('.')) amount += '.';
-        return;
-      }
-      if (amount.length >= 18 ||
-          (amount.contains('.') &&
-              amount.split('.').last.length >= currency.decimals)) {
-        return;
-      }
-      amount = amount == '0' ? key : amount + key;
-    });
-  }
-
   Future<void> save({
     bool duplicate = false,
     bool limitsApproved = false,
   }) async {
-    if (walletId == null) return;
+    if (walletId == null || !validAmount) return;
+    FocusScope.of(context).unfocus();
     setState(() => busy = true);
     final repo = ref.read(repositoryProvider);
     try {
@@ -790,8 +784,34 @@ class _TransactionFormPageState extends ConsumerState<TransactionFormPage> {
                         ),
                       ),
                       const SizedBox(height: 12),
-                      Text(
-                        '${adjustDown ? '−' : ''}$amount',
+                      TextField(
+                        key: const ValueKey('transactionAmount'),
+                        controller: amountController,
+                        keyboardType: TextInputType.numberWithOptions(
+                          decimal: currency.decimals > 0,
+                        ),
+                        textInputAction: TextInputAction.done,
+                        enabled: !busy,
+                        inputFormatters: [
+                          TextInputFormatter.withFunction((oldValue, newValue) {
+                            final text = newValue.text;
+                            final parts = text.split(RegExp(r'[.,]'));
+                            if (text.length > 18 ||
+                                !RegExp(r'^\d*(?:[.,]\d*)?$').hasMatch(text) ||
+                                (parts.length > 1 &&
+                                    (currency.decimals == 0 ||
+                                        parts.last.length > currency.decimals))) {
+                              return oldValue;
+                            }
+                            return newValue;
+                          }),
+                        ],
+                        onChanged: (_) => setState(() {}),
+                        decoration: InputDecoration(
+                          labelText: context.tr('amount'),
+                          hintText: '0',
+                          prefixText: adjustDown ? '−' : null,
+                        ),
                         style: TextStyle(
                           fontSize: amount.length > 12 ? 28 : 44,
                           fontWeight: FontWeight.w700,
@@ -1104,56 +1124,9 @@ class _TransactionFormPageState extends ConsumerState<TransactionFormPage> {
                     ),
                 ],
               ),
-              const SizedBox(height: 10),
-              GridView.count(
-                crossAxisCount: 3,
-                shrinkWrap: true,
-                physics: const NeverScrollableScrollPhysics(),
-                childAspectRatio: 1.5,
-                mainAxisSpacing: 6,
-                crossAxisSpacing: 6,
-                children: [
-                  for (final digit in [
-                    '1',
-                    '2',
-                    '3',
-                    '4',
-                    '5',
-                    '6',
-                    '7',
-                    '8',
-                    '9',
-                    '.',
-                    '0',
-                    'back',
-                  ])
-                    TextButton(
-                      style: TextButton.styleFrom(
-                        backgroundColor: Theme.of(context).colorScheme.surface,
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(18),
-                        ),
-                      ),
-                      onPressed:
-                          busy || (digit == '.' && currency.decimals == 0)
-                          ? null
-                          : () => key(digit),
-                      child: digit == 'back'
-                          ? const Icon(Icons.backspace_outlined)
-                          : Text(
-                              digit,
-                              style: TextStyle(
-                                fontSize: 24,
-                                fontWeight: FontWeight.w600,
-                                color: Theme.of(context).colorScheme.onSurface,
-                              ),
-                            ),
-                    ),
-                ],
-              ),
               const SizedBox(height: 18),
               FilledButton(
-                onPressed: busy || walletId == null || amount == '0'
+                onPressed: busy || walletId == null || !validAmount
                     ? null
                     : () => save(),
                 child: busy
