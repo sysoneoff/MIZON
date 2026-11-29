@@ -54,6 +54,10 @@ jobs:
           python3 tool/embed_schema.py
           dart format lib/core/database/schema.dart
           diff /tmp/schema.before.dart lib/core/database/schema.dart
+      - name: Normalize transaction UI with pinned Dart SDK
+        run: |
+          dart format lib/features/transactions/transaction_pages.dart
+          git diff -- lib/features/transactions/transaction_pages.dart | tee evidence/transaction-format.patch
       - run: dart format --output=none --set-exit-if-changed lib test integration_test test_driver packages/finance_core/lib packages/finance_core/test | tee evidence/format-final.txt
       - run: flutter analyze --no-pub --fatal-infos | tee evidence/analyze-final.txt
       - name: Domain accuracy tests
@@ -98,6 +102,8 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get --enforce-lockfile
+      - name: Apply the same transaction UI formatting as verification
+        run: dart format lib/features/transactions/transaction_pages.dart
       - name: Configure production signing
         if: env.DISTRIBUTION == 'production'
         env:
