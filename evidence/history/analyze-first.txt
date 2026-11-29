@@ -1,0 +1,52 @@
+Analyzing mizon...                                              
+
+  error • The method 'catchUp' isn't defined for the type 'MizonRepository' • lib/app/app.dart:52:21 • undefined_method
+  error • '_MainShell.build' ('Widget Function(BuildContext)') isn't a valid override of 'ConsumerWidget.build' ('Widget Function(BuildContext, WidgetRef)') • lib/app/app.dart:81:20 • invalid_override
+  error • Too many positional arguments: 0 expected, but 2 found • lib/app/app.dart:88:7 • extra_positional_arguments_could_be_named
+  error • Expected to find ')' • lib/app/app.dart:89:5 • expected_token
+   info • The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:drift/drift.dart' • lib/core/database/database.dart:3:8 • unnecessary_import
+   info • The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart' • lib/core/security/security_service.dart:3:8 • unnecessary_import
+warning • Unused import: '../security/security_service.dart' • lib/core/services/backup_service.dart:8:8 • unused_import
+  error • The function 'DbRow' isn't defined • lib/core/services/file_service.dart:176:28 • undefined_function
+   info • The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/core/theme/design_system.dart:1:8 • unnecessary_import
+   info • Statements in an if should be enclosed in a block • lib/core/widgets/components.dart:91:27 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/features/onboarding/onboarding_page.dart:51:73 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block • lib/features/planning/module_pages.dart:40:12 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:55:106 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:55:138 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:55:170 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:59:53 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:59:158 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:60:49 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:70:91 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:70:154 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:71:96 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:71:125 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:78:106 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/planning/module_pages.dart:78:139 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block • lib/features/planning/module_pages.dart:142:31 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/planning/module_pages.dart:226:10 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/planning/module_pages.dart:251:17 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/features/planning/module_pages.dart:272:25 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/features/planning/module_pages.dart:277:89 • use_build_context_synchronously
+warning • Unused import: 'package:finance_core/finance_core.dart' • lib/features/settings/settings_pages.dart:3:8 • unused_import
+   info • Statements in an if should be enclosed in a block • lib/features/settings/settings_pages.dart:68:38 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/tools/tool_pages.dart:103:14 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/transactions/transaction_pages.dart:78:34 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/transactions/transaction_pages.dart:81:55 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/transactions/transaction_pages.dart:81:93 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/transactions/transaction_pages.dart:82:46 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/features/transactions/transaction_pages.dart:82:130 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/import.dart:63:62 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/ledger.dart:93:51 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/ledger.dart:139:28 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:123:56 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:124:64 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:125:58 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:126:63 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:150:60 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:153:31 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:154:20 • curly_braces_in_flow_control_structures
+  error • The name 'MyApp' isn't a class • test/widget_test.dart:16:35 • creation_with_non_type
+
+48 issues found. (ran in 7.7s)

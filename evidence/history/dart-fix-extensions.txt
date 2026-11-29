@@ -1,0 +1,13 @@
+Computing fixes in mizon...
+Applying fixes...
+
+lib/core/database/repository.dart
+  curly_braces_in_flow_control_structures - 3 fixes
+
+lib/features/dashboard/dashboard_page.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/features/transactions/transaction_pages.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+5 fixes made in 3 files.

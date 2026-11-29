@@ -1,0 +1,22 @@
+00:00 +0: loading /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart
+00:00 +0: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: master key is random, 256 bit, and stable in secure storage
+00:00 +1: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +2: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:05 +3: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:08 +4: /workspace/scratch/384350e54ecd/mizon/test/security_format_test.dart: successful old PIN verification upgrades its work factor
+00:11 +5: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN brute-force lock persists
+00:16 +6: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN brute-force lock persists
+00:19 +7: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN brute-force lock persists
+00:24 +8: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: short PIN rejected
+00:24 +9: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: short backup password rejected
+00:24 +10: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: password envelope roundtrip and randomized salts/nonces
+00:32 +11: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: wrong backup password is authenticated failure
+00:37 +12: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: modified ciphertext is rejected
+00:43 +13: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: truncated and unknown backup formats rejected before KDF
+00:43 +14: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: attachment AAD prevents swapping files between transactions
+00:43 +15: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: encrypted full backup restores profiles, settings, ledger and attachments
+00:49 +16: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: restore rollback preserves existing data when a journal is damaged
+00:57 +17: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: CSV export escapes formulas and preserves amount strings
+00:57 +18: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: XLSX import/export uses local workbook and date mapping
+00:57 +19: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: import batch is atomic and can be undone
+00:57 +20: All tests passed!

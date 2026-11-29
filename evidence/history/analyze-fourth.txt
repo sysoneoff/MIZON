@@ -1,0 +1,12 @@
+Analyzing mizon...                                              
+
+   info • Statements in an if should be enclosed in a block • lib/features/planning/module_pages.dart:78:9 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/features/planning/module_pages.dart:1378:21 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/features/planning/module_pages.dart:1423:35 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:302:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:304:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:306:9 • curly_braces_in_flow_control_structures
+warning • Unused import: 'package:finance_core/finance_core.dart' • test/repository_test.dart:2:8 • unused_import
+warning • Unused import: 'package:mizon/core/security/security_service.dart' • test/security_backup_test.dart:8:8 • unused_import
+
+8 issues found. (ran in 4.1s)

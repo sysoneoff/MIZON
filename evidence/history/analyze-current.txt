@@ -1,0 +1,16 @@
+Analyzing mizon...                                              
+
+   info • The import of '../core/widgets/formats.dart' is unnecessary because all of the used elements are also provided by the import of '../core/widgets/components.dart' • lib/app/app.dart:11:8 • unnecessary_import
+  error • Expected to find ',' • lib/core/database/repository.dart:896:153 • expected_token
+  error • Too many positional arguments: 1 expected, but 2 found • lib/core/database/repository.dart:896:153 • extra_positional_arguments
+  error • Undefined name 'category_merge' • lib/core/database/repository.dart:896:153 • undefined_identifier
+  error • Expected an identifier • lib/core/database/repository.dart:896:168 • missing_identifier
+  error • Expected an identifier • lib/core/database/repository.dart:923:66 • missing_identifier
+  error • Expected an identifier • lib/core/database/repository.dart:924:91 • missing_identifier
+  error • Expected an identifier • lib/core/database/repository.dart:925:139 • missing_identifier
+   info • Statements in an if should be enclosed in a block • lib/features/planning/module_pages.dart:88:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:302:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:304:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:306:9 • curly_braces_in_flow_control_structures
+
+12 issues found. (ran in 4.2s)

@@ -1,0 +1,31 @@
+00:00 +0: loading /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart
+00:00 +0: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: wallet report preserves native USD and a historical ending balance
+00:00 +1: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: net worth report accounts for borrowed principal as a liability
+00:00 +2: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: report workbook includes module rows and precise text amounts
+00:00 +3: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: PDF is generated entirely from local fonts and journal data
+00:00 +4: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: exact money guard rejects a REAL even through direct SQL
+00:00 +5: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: malformed transaction metadata is rejected by the database
+00:00 +6: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: category hierarchy rejects cycles and parent filter includes children
+00:00 +7: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: approved corrections have deterministic priority below a personal rule
+00:00 +8: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: savings challenge is based on actual net contributions and reverses on withdrawal
+00:00 +9: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: disabled gamification does not create new awards
+00:00 +10: /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: habit boundaries, dates and levels remain deterministic
+00:00 +11: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: (setUpAll)
+00:00 +11: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +12: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz dark loads real data
+00:02 +13: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz_Cyrl light loads real data
+00:03 +14: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz_Cyrl dark loads real data
+00:03 +15: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard ru light loads real data
+00:03 +16: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard ru dark loads real data
+00:04 +17: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard en light loads real data
+00:04 +18: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard en dark loads real data
+00:04 +19: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: 320 dp screen and large text remain usable
+00:04 +20: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: primary navigation meets Android touch target guideline
+00:05 +21: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: onboarding requires no registration or network
+00:05 +22: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: every module route renders without placeholder pages
+00:10 +23: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: capture real application dashboard for design review
+00:10 +24: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: quick add keypad saves a real ledger transaction
+00:11 +25: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: parser drafts never save before explicit review
+00:12 +26: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: all localization entries provide three nonempty source languages
+00:12 +27: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: (tearDownAll)
+00:12 +27: All tests passed!

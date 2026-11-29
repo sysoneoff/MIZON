@@ -1,0 +1,56 @@
+{
+  "status_date": "2026-11-29",
+  "release_qualification": "INCOMPLETE",
+  "toolchain": {
+    "flutter": "3.38.5",
+    "dart": "3.10.4",
+    "sqlcipher": "4.10.0 community"
+  },
+  "host_tests": {
+    "core_passed": 107,
+    "flutter_passed": 119,
+    "total_distinct_suite_tests": 226
+  },
+  "analyze": "PASS \u2014 No issues found",
+  "format": "PASS \u2014 48 files, 0 changes",
+  "feature_inventory": {
+    "SOURCE": 364,
+    "NATIVE PENDING": 30,
+    "PARTIAL": 2
+  },
+  "stress_rows": {
+    "drift_repository": 100017,
+    "direct_sql": 100031
+  },
+  "offline": {
+    "source_network_scan": "PASS",
+    "built_manifest": "NOT RUN",
+    "errors": [],
+    "scope": "Static source and manifest checks; does not substitute for physical-device packet capture."
+  },
+  "workflows": {
+    "parser": "PyYAML BaseLoader",
+    "workflows": [
+      {
+        "file": ".github/workflows/android.yml",
+        "syntax": "PASS",
+        "execution": "NOT RUN"
+      },
+      {
+        "file": ".github/workflows/device-check.yml",
+        "syntax": "PASS",
+        "execution": "NOT RUN"
+      },
+      {
+        "file": ".github/workflows/ios.yml",
+        "syntax": "PASS",
+        "execution": "NOT RUN"
+      }
+    ],
+    "scope": "YAML parsing only; GitHub Actions execution and action semantics not established"
+  },
+  "android_apk_aab": "NOT RUN",
+  "ios_compile": "NOT RUN",
+  "native_device_protocol": "NOT RUN",
+  "repository": "NOT SELECTED \u2014 no remote mutation"
+}

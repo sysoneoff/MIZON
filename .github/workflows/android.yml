@@ -1,0 +1,123 @@
+name: MIZON Android
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      distribution:
+        description: QA is independently installable; production requires your signing secrets
+        required: true
+        type: choice
+        default: qa
+        options: [qa, production]
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+concurrency:
+  group: mizon-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  CI: 'true'
+  BOT: 'true'
+  FLUTTER_SUPPRESS_ANALYTICS: 'true'
+  DART_SUPPRESS_ANALYTICS: 'true'
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - name: Prepare fresh verification evidence
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+          shutil.rmtree('evidence', ignore_errors=True)
+          Path('evidence').mkdir()
+          PY
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.38.5'
+          channel: stable
+          cache: true
+      - run: flutter config --no-analytics
+      - run: flutter pub get --enforce-lockfile
+      - name: Verify generated schema
+        run: |
+          cp lib/core/database/schema.dart /tmp/schema.before.dart
+          python3 tool/embed_schema.py
+          dart format lib/core/database/schema.dart
+          diff /tmp/schema.before.dart lib/core/database/schema.dart
+      - run: dart format --output=none --set-exit-if-changed lib test integration_test test_driver packages/finance_core/lib packages/finance_core/test | tee evidence/format-final.txt
+      - run: flutter analyze --no-pub --fatal-infos | tee evidence/analyze-final.txt
+      - name: Domain accuracy tests
+        working-directory: packages/finance_core
+        run: |
+          dart pub get --enforce-lockfile
+          dart test --reporter expanded | tee ../../evidence/core-tests-final.txt
+      - name: Build verified host SQLCipher
+        run: bash tool/ci_sqlcipher.sh
+      - name: Flutter, SQLCipher, migration, backup, security and UI tests
+        env:
+          MIZON_SQLCIPHER_PATH: ${{ github.workspace }}/.ci/libmizon-sqlcipher.so
+        run: flutter test --no-pub --reporter expanded | tee evidence/flutter-tests-final.txt
+      - name: Offline source policy
+        run: python3 tool/audit_offline.py
+      - name: 100001-row stress and interrupted-commit recovery
+        env:
+          MIZON_SQLCIPHER_PATH: ${{ github.workspace }}/.ci/libmizon-sqlcipher.so
+        run: python3 tool/host_benchmark.py | tee evidence/host-benchmark-log.txt
+      - name: Summarize current host verification
+        run: python3 tool/finalize_reports.py --ci-summary
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verification-${{ github.run_number }}
+          path: evidence/
+  build:
+    needs: verify
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      DISTRIBUTION: ${{ inputs.distribution || 'qa' }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.38.5'
+          channel: stable
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - name: Configure production signing
+        if: env.DISTRIBUTION == 'production'
+        env:
+          MIZON_KEYSTORE_BASE64: ${{ secrets.MIZON_KEYSTORE_BASE64 }}
+          MIZON_STORE_PASSWORD: ${{ secrets.MIZON_STORE_PASSWORD }}
+          MIZON_KEY_PASSWORD: ${{ secrets.MIZON_KEY_PASSWORD }}
+          MIZON_KEY_ALIAS: ${{ secrets.MIZON_KEY_ALIAS }}
+        run: python3 tool/configure_signing.py
+      - name: Build APK
+        run: flutter build apk --release --flavor "$DISTRIBUTION" --obfuscate --split-debug-info=build/symbols
+      - name: Build AAB
+        run: flutter build appbundle --release --flavor "$DISTRIBUTION" --obfuscate --split-debug-info=build/symbols
+      - name: Verify release manifest has no network permission
+        run: python3 tool/audit_offline.py --built
+      - name: Artifact checksums
+        run: python3 tool/artifact_checksums.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MIZON-${{ env.DISTRIBUTION }}-${{ github.run_number }}
+          if-no-files-found: error
+          path: |
+            build/app/outputs/flutter-apk/*-release.apk
+            build/app/outputs/bundle/*Release/*.aab
+            build/symbols/
+            evidence/artifact-checksums.json

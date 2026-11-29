@@ -1,0 +1,109 @@
+00:00 +0: loading test/frequency_test.dart
+00:00 +0: test/frequency_test.dart: frequency requires three distinct recorded days
+00:00 +1: test/frequency_test.dart: unequal amounts or currencies never form a false recurring group
+00:00 +2: test/frequency_test.dart: irregular gaps do not qualify
+00:00 +3: test/frequency_test.dart: monthly month-end variation is explained by the median interval
+00:00 +4: test/frequency_test.dart: currency precision and monetary bounds survive frequency analysis
+00:00 +5: test/finance_core_test.dart: Exact money parse 0
+00:00 +6: test/finance_core_test.dart: Exact money parse 0.01
+00:00 +7: test/finance_core_test.dart: Exact money parse 1.23
+00:00 +8: test/finance_core_test.dart: Exact money parse 150 000
+00:00 +9: test/finance_core_test.dart: Exact money parse -0.01
+00:00 +10: test/finance_core_test.dart: Exact money parse 90000000000000
+00:00 +11: test/finance_core_test.dart: Exact money reject NaN
+00:00 +12: test/finance_core_test.dart: Exact money reject 1e9
+00:00 +13: test/finance_core_test.dart: Exact money reject 1,500
+00:00 +14: test/finance_core_test.dart: Exact money reject 1.001
+00:00 +15: test/finance_core_test.dart: Exact money reject Infinity
+00:00 +16: test/finance_core_test.dart: Exact money reject 90000000000001
+00:00 +17: test/finance_core_test.dart: Exact money reject -90000000000001
+00:00 +18: test/finance_core_test.dart: Exact money reject 
+00:00 +19: test/finance_core_test.dart: Exact money half-even (1, 2, 0)
+00:00 +20: test/finance_core_test.dart: Exact money half-even (3, 2, 2)
+00:00 +21: test/finance_core_test.dart: Exact money half-even (5, 2, 2)
+00:00 +22: test/finance_core_test.dart: Exact money half-even (7, 2, 4)
+00:00 +23: test/finance_core_test.dart: Exact money half-even (-1, 2, 0)
+00:00 +24: test/finance_core_test.dart: Exact money half-even (-3, 2, -2)
+00:00 +25: test/finance_core_test.dart: Exact money half-even (-5, 2, -2)
+00:00 +26: test/finance_core_test.dart: Exact money currency mismatch
+00:00 +27: test/finance_core_test.dart: Exact money conversion exact
+00:00 +28: test/finance_core_test.dart: Exact money ratio inverse
+00:00 +29: test/finance_core_test.dart: Exact money zero rate forbidden
+00:00 +30: test/finance_core_test.dart: Exact money overflow rejected
+00:00 +31: test/finance_core_test.dart: Exact money format groups and decimals
+00:00 +32: test/finance_core_test.dart: Ledger integrity income balanced
+00:00 +33: test/finance_core_test.dart: Ledger integrity expense balanced
+00:00 +34: test/finance_core_test.dart: Ledger integrity borrow is liability, not income
+00:00 +35: test/finance_core_test.dart: Ledger integrity saving does not create expense
+00:00 +36: test/finance_core_test.dart: Ledger integrity fee is separate expense
+00:00 +37: test/finance_core_test.dart: Ledger integrity cross-profile rejected
+00:00 +38: test/finance_core_test.dart: Ledger integrity unbalanced rejected
+00:00 +39: test/finance_core_test.dart: Ledger integrity negative amount rejected
+00:00 +40: test/finance_core_test.dart: Ledger integrity zero amount rejected
+00:00 +41: test/finance_core_test.dart: Ledger integrity transfer to same wallet rejected
+00:00 +42: test/finance_core_test.dart: Ledger integrity principal and interest split
+00:00 +43: test/finance_core_test.dart: Ledger integrity debt overpayment rejected
+00:00 +44: test/finance_core_test.dart: Ledger integrity split rounding remainder balanced
+00:00 +45: test/finance_core_test.dart: Ledger integrity FX clearing balances each currency
+00:00 +46: test/finance_core_test.dart: Budgets and savings inclusive final day
+00:00 +47: test/finance_core_test.dart: Budgets and savings expired budget safe limit zero
+00:00 +48: test/finance_core_test.dart: Budgets and savings overbudget zero safe limit
+00:00 +49: test/finance_core_test.dart: Budgets and savings rollover
+00:00 +50: test/finance_core_test.dart: Budgets and savings bad thresholds
+00:00 +51: test/finance_core_test.dart: Budgets and savings savings daily ceiling
+00:00 +52: test/finance_core_test.dart: Budgets and savings no synthetic completion date
+00:00 +53: test/finance_core_test.dart: Budgets and savings completed goal
+00:00 +54: test/finance_core_test.dart: Budgets and savings partial debt
+00:00 +55: test/finance_core_test.dart: Budgets and savings overpayment
+00:00 +56: test/finance_core_test.dart: Credit schedules LoanMethod.annuity 0
+00:00 +57: test/finance_core_test.dart: Credit schedules LoanMethod.annuity 12
+00:00 +58: test/finance_core_test.dart: Credit schedules LoanMethod.annuity 36.5
+00:00 +59: test/finance_core_test.dart: Credit schedules LoanMethod.differentiated 0
+00:00 +60: test/finance_core_test.dart: Credit schedules LoanMethod.differentiated 12
+00:00 +61: test/finance_core_test.dart: Credit schedules LoanMethod.differentiated 36.5
+00:00 +62: test/finance_core_test.dart: Credit schedules known annuity amount
+00:00 +63: test/finance_core_test.dart: Credit schedules 0 percent total
+00:00 +64: test/finance_core_test.dart: Credit schedules down payment excluded from financing
+00:00 +65: test/finance_core_test.dart: Credit schedules full prepayment closes loan
+00:00 +66: test/finance_core_test.dart: Credit schedules reject term 0
+00:00 +67: test/finance_core_test.dart: Credit schedules reject term -1
+00:00 +68: test/finance_core_test.dart: Credit schedules reject term 601
+00:00 +69: test/finance_core_test.dart: Calendar recurrence month anchor preserved
+00:00 +70: test/finance_core_test.dart: Calendar recurrence leap year anchor restored
+00:00 +71: test/finance_core_test.dart: Calendar recurrence idempotent occurrence
+00:00 +72: test/finance_core_test.dart: Calendar recurrence pause generates nothing
+00:00 +73: test/finance_core_test.dart: Calendar recurrence future rule generates nothing
+00:00 +74: test/finance_core_test.dart: Calendar recurrence end date inclusive
+00:00 +75: test/finance_core_test.dart: Calendar recurrence invalid interval
+00:00 +76: test/finance_core_test.dart: Parser without models Benzin 150 ming
+00:00 +77: test/finance_core_test.dart: Parser without models ovqat 45 ming
+00:00 +78: test/finance_core_test.dart: Parser without models taxi 50k
+00:00 +79: test/finance_core_test.dart: Parser without models salary 1.5 mln
+00:00 +80: test/finance_core_test.dart: Parser without models Бензин 150 минг
+00:00 +81: test/finance_core_test.dart: Parser without models маош 2 миллион
+00:00 +82: test/finance_core_test.dart: Parser without models lunch 12.50 USD
+00:00 +83: test/finance_core_test.dart: Parser without models еда 500 RUB
+00:00 +84: test/finance_core_test.dart: Parser without models gift 1 milliard
+00:00 +85: test/finance_core_test.dart: Parser without models three transactions
+00:00 +86: test/finance_core_test.dart: Parser without models yesterday
+00:00 +87: test/finance_core_test.dart: Parser without models English income
+00:00 +88: test/finance_core_test.dart: Parser without models uncertain ovqat 1,500
+00:00 +89: test/finance_core_test.dart: Parser without models uncertain ovqat
+00:00 +90: test/finance_core_test.dart: Parser without models uncertain ovqat 100 va 200
+00:00 +91: test/finance_core_test.dart: Parser without models uncertain ovqat -50
+00:00 +92: test/finance_core_test.dart: Parser without models uncertain ovqat 0
+00:00 +93: test/finance_core_test.dart: Parser without models uncertain ovqat 2026-02-30 50
+00:00 +94: test/finance_core_test.dart: Parser without models personal rule priority
+00:00 +95: test/finance_core_test.dart: Parser without models fuzzy match requires review
+00:00 +96: test/finance_core_test.dart: Parser without models conflicting custom rules
+00:00 +97: test/finance_core_test.dart: Analytics with evidence insufficient history yields no forecast
+00:00 +98: test/finance_core_test.dart: Analytics with evidence no fake health score
+00:00 +99: test/finance_core_test.dart: Analytics with evidence IQR detects outlier
+00:00 +100: test/finance_core_test.dart: Analytics with evidence regression
+00:00 +101: test/finance_core_test.dart: Analytics with evidence downsample keeps boundaries
+00:00 +102: test/finance_core_test.dart: CSV and imports quoted fields roundtrip
+00:00 +103: test/finance_core_test.dart: CSV and imports reject malformed csv
+00:00 +104: test/finance_core_test.dart: CSV and imports formula injection escaped
+00:00 +105: test/finance_core_test.dart: CSV and imports duplicate preview
+00:00 +106: test/finance_core_test.dart: CSV and imports bad date rejected
+00:00 +107: All tests passed!

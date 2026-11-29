@@ -1,0 +1,88 @@
+00:00 +0: loading /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart
+test/report_habits_test.dart:48:60: Error: The method 'match' isn't defined for the type 'CategoryEngine'.
+ - 'CategoryEngine' is from 'package:finance_core/src/parser.dart' ('packages/finance_core/lib/src/parser.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'match'.
+    final engine=await repo.categoryEngine();expect(engine.match('Coffee shop').categoryId,food);
+                                                           ^^^^^
+test/report_habits_test.dart:49:183: Error: The method 'match' isn't defined for the type 'CategoryEngine'.
+ - 'CategoryEngine' is from 'package:finance_core/src/parser.dart' ('packages/finance_core/lib/src/parser.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'match'.
+    final other=await repo.categoryId('other');await repo.addRecord('category_rules',{'keyword':'coffee shop','category_id':other,'priority':0});expect((await repo.categoryEngine()).match('Coffee shop').categoryId,other);
+                                                                                          ^^^^^
+00:00 +0 -1: loading /workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart [E]
+  Failed to load "/workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart":
+  Compilation failed for testPath=/workspace/scratch/384350e54ecd/mizon/test/report_habits_test.dart: test/report_habits_test.dart:48:60: Error: The method 'match' isn't defined for the type 'CategoryEngine'.
+   - 'CategoryEngine' is from 'package:finance_core/src/parser.dart' ('packages/finance_core/lib/src/parser.dart').
+  Try correcting the name to the name of an existing method, or defining a method named 'match'.
+      final engine=await repo.categoryEngine();expect(engine.match('Coffee shop').categoryId,food);
+                                                             ^^^^^
+  test/report_habits_test.dart:49:183: Error: The method 'match' isn't defined for the type 'CategoryEngine'.
+   - 'CategoryEngine' is from 'package:finance_core/src/parser.dart' ('packages/finance_core/lib/src/parser.dart').
+  Try correcting the name to the name of an existing method, or defining a method named 'match'.
+      final other=await repo.categoryId('other');await repo.addRecord('category_rules',{'keyword':'coffee shop','category_id':other,'priority':0});expect((await repo.categoryEngine()).match('Coffee shop').categoryId,other);
+                                                                                                                                                                                        ^^^^^
+  .
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 34:3  throwToolExit
+  package:flutter_tools/src/compile.dart 911:11    DefaultResidentCompiler._compile.<fn>
+  dart:async/zone.dart 1538:47                     _rootRunUnary
+  dart:async/zone.dart 1429:19                     _CustomZone.runUnary
+  dart:async/future_impl.dart 948:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 977:13               Future._propagateToListeners
+  dart:async/future_impl.dart 862:9                Future._propagateToListeners
+  dart:async/future_impl.dart 720:5                Future._completeWithValue
+  dart:async/future_impl.dart 804:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone.dart 1525:13                     _rootRun
+  dart:async/zone.dart 1422:19                     _CustomZone.run
+  dart:async/zone.dart 1321:7                      _CustomZone.runGuarded
+  dart:async/zone.dart 1362:23                     _CustomZone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 194:5      _RawReceivePort._handleMessage
+  
+00:00 +0 -1: /workspace/scratch/384350e54ecd/mizon/test/financial_edges_test.dart: member shares balance exactly and refund reverses the same shares
+00:00 +1 -1: /workspace/scratch/384350e54ecd/mizon/test/financial_edges_test.dart: invalid member share leaves no partial financial record
+00:00 +2 -1: /workspace/scratch/384350e54ecd/mizon/test/financial_edges_test.dart: member category and wallet budget uses proportional category shares
+00:00 +3 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: SQLCipher is really loaded and enforces integrity
+00:00 +4 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: SQLCipher is really loaded and enforces integrity
+00:00 +5 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: SQLCipher is really loaded and enforces integrity
+00:00 +6 -1: /workspace/scratch/384350e54ecd/mizon/test/migration_test.dart: v1 encrypted database upgrades without losing user data
+00:00 +7 -1: /workspace/scratch/384350e54ecd/mizon/test/migration_test.dart: v1 encrypted database upgrades without losing user data
+00:00 +8 -1: /workspace/scratch/384350e54ecd/mizon/test/migration_test.dart: v1 encrypted database upgrades without losing user data
+00:00 +9 -1: /workspace/scratch/384350e54ecd/mizon/test/migration_test.dart: v1 encrypted database upgrades without losing user data
+00:00 +10 -1: /workspace/scratch/384350e54ecd/mizon/test/migration_test.dart: v1 encrypted database upgrades without losing user data
+00:00 +11 -1: /workspace/scratch/384350e54ecd/mizon/test/migration_test.dart: v1 encrypted database upgrades without losing user data
+00:00 +12 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: income and refund are distinct
+00:00 +13 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: income and refund are distinct
+00:00 +14 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: income and refund are distinct
+00:00 +15 -1: /workspace/scratch/384350e54ecd/mizon/test/migration_test.dart: unknown future schema fails rather than resetting data
+00:00 +16 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: same-currency transfer only fee affects expense
+00:00 +17 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: missing rate never defaults to 1
+00:00 +18 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: FX snapshots survive a later rate update
+00:00 +19 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: negative balance adjustments are equity, not expense
+00:00 +20 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: cancel and restore change actual ledger totals
+00:00 +21 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: financial revision is immutable and replaces previous totals
+00:01 +22 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: posted entries cannot be edited even by direct SQL
+00:01 +23 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: direct insert of posted transaction is forbidden
+00:01 +24 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: failed split leaves no partial transaction
+00:01 +25 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: duplicate requires explicit override
+00:01 +26 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: cross-profile wallet rejected
+00:01 +27 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: foreign key rejects cross-profile category
+00:01 +28 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: goal contributions are transfers and withdrawals preserve totals
+00:01 +29 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: borrowed principal and partial repayment never inflate income or expense
+00:01 +30 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: lending and collection classify interest as income
+00:01 +31 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: loan installment idempotency
+00:01 +32 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: early payoff closes principal and removes future estimates
+00:01 +33 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: recurrence catch-up stays pending until confirmed and cannot double post
+00:01 +34 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: 100-row keyset pagination has no repeats
+00:01 +35 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: summary cache can be rebuilt from ledger
+00:01 +36 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: scoped tags and search use bound SQL values
+00:01 +37 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: cross-currency display uses source amount and source currency
+00:01 +38 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: foreign asset book value reaches zero after disposal at a changed rate
+00:01 +39 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: cached balances are reconstructible from the immutable ledger
+00:01 +40 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: debt origin cannot be cancelled while dependent principal payments remain
+00:01 +41 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: merged category history and filters resolve to the target
+00:02 +42 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: future posting is rejected and a planned occurrence appears in calendar only
+00:02 +43 -1: /workspace/scratch/384350e54ecd/mizon/test/repository_test.dart: subscription month-end anchor survives February
+00:02 +44 -1: Some tests failed.

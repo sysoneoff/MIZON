@@ -1,0 +1,10 @@
+Analyzing mizon...                                              
+
+  error • The argument type 'int?' can't be assigned to the parameter type 'int'.  • lib/core/services/file_service.dart:431:40 • argument_type_not_assignable
+   info • Statements in an if should be enclosed in a block • lib/features/planning/module_pages.dart:94:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:306:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:308:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:310:9 • curly_braces_in_flow_control_structures
+   info • The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'dart:typed_data' • test/security_format_test.dart:4:8 • unnecessary_import
+
+6 issues found. (ran in 6.2s)

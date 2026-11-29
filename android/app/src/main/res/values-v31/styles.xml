@@ -1,0 +1,1 @@
+<resources><style name="LaunchTheme" parent="Theme.AppCompat.Light.NoActionBar"><item name="android:windowSplashScreenBackground">#F5F7FB</item><item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash</item><item name="android:windowLightStatusBar">true</item><item name="android:statusBarColor">#F5F7FB</item></style></resources>

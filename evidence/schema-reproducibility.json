@@ -1,0 +1,6 @@
+{
+  "result": "PASS",
+  "scope": "Regenerated and formatted Dart schema exactly equals previous bytes",
+  "sha256": "f3b6b7a6f485655c8ca940aa666b8e95df985ccdcb9cc16b4584635f52a935e7",
+  "schema_statements": 126
+}

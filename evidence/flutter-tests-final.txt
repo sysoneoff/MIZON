@@ -1,0 +1,122 @@
+00:00 +0: loading /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart
+00:00 +0: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: (setUpAll)
+00:00 +0: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +1: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +2: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +3: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +4: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +5: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +6: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +7: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +8: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +9: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +10: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +11: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +12: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +13: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +14: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +15: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +16: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +17: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +18: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:01 +19: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +20: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +21: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +22: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +23: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +24: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +25: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +26: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +27: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +28: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +29: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +30: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +31: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +32: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +33: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +34: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +35: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: dashboard uz light loads real data
+00:02 +36: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +37: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +38: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +39: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +40: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +41: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +42: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +43: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +44: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +45: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +46: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +47: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +48: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +49: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +50: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +51: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +52: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +53: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:02 +54: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +55: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +56: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +57: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +58: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +59: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +60: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +61: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +62: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +63: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +64: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +65: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:03 +66: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +67: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +68: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +69: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +70: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +71: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +72: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +73: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +74: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +75: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +76: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +77: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:04 +78: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:05 +79: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:05 +80: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:05 +81: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:05 +82: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:05 +83: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:05 +84: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:05 +85: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:05 +86: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:06 +87: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:07 +88: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN verifies without storing plaintext
+00:09 +89: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: every module route renders without placeholder pages
+00:10 +90: /workspace/scratch/384350e54ecd/mizon/test/ui_test.dart: every module route renders without placeholder pages
+00:10 +91: /workspace/scratch/384350e54ecd/mizon/test/performance_test.dart: 100001 transactions: real repository save, search, summary and cursor
+00:11 +92: /workspace/scratch/384350e54ecd/mizon/test/performance_test.dart: 100001 transactions: real repository save, search, summary and cursor
+00:12 +93: /workspace/scratch/384350e54ecd/mizon/test/performance_test.dart: 100001 transactions: real repository save, search, summary and cursor
+00:13 +94: /workspace/scratch/384350e54ecd/mizon/test/performance_test.dart: 100001 transactions: real repository save, search, summary and cursor
+00:13 +95: /workspace/scratch/384350e54ecd/mizon/test/performance_test.dart: 100001 transactions: real repository save, search, summary and cursor
+00:14 +96: /workspace/scratch/384350e54ecd/mizon/test/performance_test.dart: 100001 transactions: real repository save, search, summary and cursor
+00:14 +97: /workspace/scratch/384350e54ecd/mizon/test/performance_test.dart: 100001 transactions: real repository save, search, summary and cursor
+00:15 +98: /workspace/scratch/384350e54ecd/mizon/test/performance_test.dart: 100001 transactions: real repository save, search, summary and cursor
+00:15 +99: /workspace/scratch/384350e54ecd/mizon/test/performance_test.dart: 100001 transactions: real repository save, search, summary and cursor
+00:15 +100: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN brute-force lock persists
+00:20 +101: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN brute-force lock persists
+00:22 +102: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: PIN brute-force lock persists
+00:27 +103: /workspace/scratch/384350e54ecd/mizon/test/device_access_test.dart: an unlocked profile cannot export another PIN-protected profile through full backup
+00:27 +104: /workspace/scratch/384350e54ecd/mizon/test/device_access_test.dart: an unlocked profile cannot export another PIN-protected profile through full backup
+00:27 +105: /workspace/scratch/384350e54ecd/mizon/test/device_access_test.dart: an unlocked profile cannot export another PIN-protected profile through full backup
+00:27 +106: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: password envelope roundtrip and randomized salts/nonces
+00:35 +107: /workspace/scratch/384350e54ecd/mizon/test/device_access_test.dart: automatic full backup approval is revoked by PIN or profile changes
+00:35 +108: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: wrong backup password is authenticated failure
+00:40 +109: /workspace/scratch/384350e54ecd/mizon/test/device_access_test.dart: device data grants expire against monotonic uptime
+00:40 +110: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: modified ciphertext is rejected
+00:45 +111: /workspace/scratch/384350e54ecd/mizon/test/device_access_test.dart: restore cannot overwrite a newly protected target without its PIN approval
+00:46 +112: /workspace/scratch/384350e54ecd/mizon/test/device_access_test.dart: restore cannot overwrite a newly protected target without its PIN approval
+00:46 +113: /workspace/scratch/384350e54ecd/mizon/test/device_access_test.dart: restore cannot overwrite a newly protected target without its PIN approval
+00:48 +114: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: encrypted full backup restores profiles, settings, ledger and attachments
+00:51 +115: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: restore rollback preserves existing data when a journal is damaged
+00:59 +116: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: CSV export escapes formulas and preserves amount strings
+00:59 +117: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: XLSX import/export uses local workbook and date mapping
+00:59 +118: /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart: import batch is atomic and can be undone
+01:00 +119: All tests passed!

@@ -1,0 +1,9 @@
+name: finance_core
+description: Deterministic, offline financial accounting for MIZON.
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: '>=3.7.0 <4.0.0'
+dev_dependencies:
+  test: ^1.25.15
+  lints: ^5.1.1

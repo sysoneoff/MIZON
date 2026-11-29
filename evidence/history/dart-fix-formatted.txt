@@ -1,0 +1,58 @@
+Computing fixes in mizon...
+Applying fixes...
+
+lib/core/database/database.dart
+  curly_braces_in_flow_control_structures - 4 fixes
+
+lib/core/database/planning_repository.dart
+  curly_braces_in_flow_control_structures - 5 fixes
+
+lib/core/database/repository.dart
+  curly_braces_in_flow_control_structures - 14 fixes
+
+lib/core/security/security_service.dart
+  curly_braces_in_flow_control_structures - 3 fixes
+
+lib/core/services/backup_service.dart
+  curly_braces_in_flow_control_structures - 4 fixes
+
+lib/core/services/file_service.dart
+  curly_braces_in_flow_control_structures - 4 fixes
+
+lib/core/services/notification_service.dart
+  curly_braces_in_flow_control_structures - 8 fixes
+
+lib/core/widgets/components.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/features/analytics/analytics_page.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/features/planning/calculator_page.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/features/planning/module_pages.dart
+  curly_braces_in_flow_control_structures - 5 fixes
+
+lib/features/settings/settings_pages.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/features/tools/tool_pages.dart
+  curly_braces_in_flow_control_structures - 2 fixes
+
+lib/features/transactions/transaction_pages.dart
+  curly_braces_in_flow_control_structures - 7 fixes
+
+packages/finance_core/lib/src/analytics.dart
+  curly_braces_in_flow_control_structures - 2 fixes
+
+packages/finance_core/lib/src/habits.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+packages/finance_core/lib/src/parser.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+test/test_support.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+65 fixes made in 18 files.

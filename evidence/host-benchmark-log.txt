@@ -1,0 +1,51 @@
+2026-11-29 11:14:07.702: ERROR CORE sqlcipher_page_cipher: hmac check failed for pgno=1
+2026-11-29 11:14:07.702: ERROR CORE sqlite3Codec: error decrypting page 1 data: 1
+2026-11-29 11:14:07.702: ERROR CORE sqlcipher_codec_ctx_set_error 1
+{
+  "environment": "Linux x86_64 host; not an Android/iOS device",
+  "sqlcipher": "4.10.0 community",
+  "transactions": 100031,
+  "seed_seconds": 24.089,
+  "search": {
+    "median_ms": 50.546,
+    "p95_ms": 70.744,
+    "samples": 30
+  },
+  "monthly_summary_query": {
+    "median_ms": 0.008,
+    "p95_ms": 0.014,
+    "samples": 30
+  },
+  "cursor_page": {
+    "median_ms": 0.006,
+    "p95_ms": 0.007,
+    "samples": 30
+  },
+  "wallet_balance": {
+    "median_ms": 0.004,
+    "p95_ms": 0.004,
+    "samples": 30
+  },
+  "save": {
+    "median_ms": 0.672,
+    "p95_ms": 0.957,
+    "samples": 30,
+    "scope": "encrypted SQL write and trigger validation; excludes Flutter repository aggregates"
+  },
+  "checks": {
+    "ledger_balanced": true,
+    "foreign_keys": true,
+    "encrypted_header": true,
+    "plaintext_read_rejected": true,
+    "wrong_key_rejected": true,
+    "process_kill_rollback": true,
+    "failed_migration_rollback": true
+  },
+  "device_targets": {
+    "cold_start": "NOT RUN",
+    "save_100ms": "NOT DEVICE-VERIFIED",
+    "search_200ms": "NOT DEVICE-VERIFIED",
+    "report_300ms": "NOT DEVICE-VERIFIED",
+    "fps_60": "NOT RUN"
+  }
+}

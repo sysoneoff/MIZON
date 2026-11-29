@@ -1,0 +1,21 @@
+{
+  "parser": "PyYAML BaseLoader",
+  "workflows": [
+    {
+      "file": ".github/workflows/android.yml",
+      "syntax": "PASS",
+      "execution": "NOT RUN"
+    },
+    {
+      "file": ".github/workflows/device-check.yml",
+      "syntax": "PASS",
+      "execution": "NOT RUN"
+    },
+    {
+      "file": ".github/workflows/ios.yml",
+      "syntax": "PASS",
+      "execution": "NOT RUN"
+    }
+  ],
+  "scope": "YAML parsing only; GitHub Actions execution and action semantics not established"
+}

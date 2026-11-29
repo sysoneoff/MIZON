@@ -1,0 +1,9 @@
+Analyzing mizon...                                              
+
+   info • Statements in an if should be enclosed in a block • lib/features/planning/module_pages.dart:93:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:306:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:308:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:310:9 • curly_braces_in_flow_control_structures
+   info • The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'dart:typed_data' • test/security_format_test.dart:4:8 • unnecessary_import
+
+5 issues found. (ran in 4.7s)

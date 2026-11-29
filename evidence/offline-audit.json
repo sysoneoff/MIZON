@@ -1,0 +1,6 @@
+{
+  "source_network_scan": "PASS",
+  "built_manifest": "NOT RUN",
+  "errors": [],
+  "scope": "Static source and manifest checks; does not substitute for physical-device packet capture."
+}

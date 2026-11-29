@@ -1,0 +1,28 @@
+{
+  "environment": "Flutter test / Linux x86_64 host; not a phone",
+  "transactions": 100017,
+  "sqlcipher": "4.10.0 community",
+  "seed_seconds": 6.347,
+  "repository_save": {
+    "median_ms": 11.302,
+    "p95_ms": 14.375,
+    "samples": 15
+  },
+  "repository_search": {
+    "median_ms": 32.797,
+    "p95_ms": 36.058,
+    "samples": 15
+  },
+  "monthly_totals": {
+    "median_ms": 0.099,
+    "p95_ms": 0.178,
+    "samples": 15
+  },
+  "cursor_page": {
+    "median_ms": 1.071,
+    "p95_ms": 1.605,
+    "samples": 15
+  },
+  "includes": "Drift repository, encrypted SQLite, balanced ledger, cache updates, daily/monthly aggregation, category/tag validation and audit log",
+  "device_verification": "NOT RUN"
+}

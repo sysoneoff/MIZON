@@ -1,0 +1,3 @@
+00:00 +0: loading /workspace/scratch/384350e54ecd/mizon/test/performance_test.dart
+00:00 +0: 100001 transactions: real repository save, search, summary and cursor
+00:09 +1: All tests passed!

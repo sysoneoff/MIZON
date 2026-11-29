@@ -1,0 +1,10 @@
+Analyzing mizon...                                              
+
+  error • Undefined name 'Endian' • lib/core/security/security_service.dart:160:52 • undefined_identifier
+  error • Undefined name 'Endian' • lib/core/security/security_service.dart:173:79 • undefined_identifier
+   info • Statements in an if should be enclosed in a block • lib/features/planning/module_pages.dart:93:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:306:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:308:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • packages/finance_core/lib/src/parser.dart:310:9 • curly_braces_in_flow_control_structures
+
+6 issues found. (ran in 4.5s)

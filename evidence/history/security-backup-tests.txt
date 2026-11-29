@@ -1,0 +1,17 @@
+00:00 +0: loading /workspace/scratch/384350e54ecd/mizon/test/security_backup_test.dart
+00:00 +0: master key is random, 256 bit, and stable in secure storage
+00:00 +1: PIN verifies without storing plaintext
+00:03 +2: PIN brute-force lock persists
+00:11 +3: short PIN rejected
+00:11 +4: short backup password rejected
+00:11 +5: password envelope roundtrip and randomized salts/nonces
+00:15 +6: wrong backup password is authenticated failure
+00:17 +7: modified ciphertext is rejected
+00:20 +8: truncated and unknown backup formats rejected before KDF
+00:20 +9: attachment AAD prevents swapping files between transactions
+00:20 +10: encrypted full backup restores profiles, settings, ledger and attachments
+00:23 +11: restore rollback preserves existing data when a journal is damaged
+00:27 +12: CSV export escapes formulas and preserves amount strings
+00:27 +13: XLSX import/export uses local workbook and date mapping
+00:27 +14: import batch is atomic and can be undone
+00:27 +15: All tests passed!
